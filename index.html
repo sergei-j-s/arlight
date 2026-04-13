@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Front Test</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-light">
+
+  <header class="header">
+    <h1 class="header__title">Front Test</h1>
+    <div class="header__tabs">
+      Открытых вкладок: <span id="tab-count">1</span>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="cards" aria-label="Карточки">
+      <div class="card">
+        <h2 class="card__title">Настольные светильники ОРНЕЛЛА</h2>
+        <p class="card__text">Вы заходите в комнату, и первое, что притягивает взгляд — это мягкий, теплый шар света. Светильники ОРНЕЛЛА созданы не для того, чтобы просто освещать. Они созданы для того, чтобы создавать настроение.</p>
+        <button class="btn card__btn">Подробнее</button>
+      </div>
+      <div class="card">
+        <h2 class="card__title">Светодиодная лента с характером: УЛ А140 Мультипауэр</h2>
+        <p class="card__text">Купили ленту для подсветки, а через несколько месяцев поняли, что хочется ярче? Или переделали проект, и теперь нужно больше света на кухне, чем планировали изначально? Раньше приходилось выбрасывать ленту и покупать новую. Сейчас — нет.</p>
+        <button class="btn card__btn">Подробнее</button>
+      </div>
+      <div class="card">
+        <h2 class="card__title">Подсветка для мест с высокой и низкой температурой: Лента COB X480</h2>
+        <p class="card__text">Обычная светодиодная лента в сауне долго функционировать не сможет — пар и перепады температур убьют ее за пару сезонов. А зимой на улице она и вовсе перестанет работать. И это обидно, ведь так хочется сделать уютной даже самую экстремальную зону: будь то парная, открытая веранда или зимний сад с подогревом.</p>
+        <button class="btn card__btn">Подробнее</button>
+      </div>
+      <div class="card">
+        <h2 class="card__title">Камень, который светится. Новая встреча с природой — УМАНИ</h2>
+        <p class="card__text">Вы замечали, какие разные ассоциации возникают от того или иного материала? Пластик — чужой, холодный, бездушный. Дерево — теплое, живое. А камень — это вечность и уверенность, это что-то настоящее. Камень хочется трогать, гладить, рассматривать прожилки.</p>
+        <button class="btn card__btn">Подробнее</button>
+      </div>
+    </section>
+
+    <section class="subscribe" aria-label="Форма подписки">
+      <h2 class="subscribe__title">Подписка на рассылку</h2>
+      <form class="subscribe__form" id="subscribe-form" novalidate>
+        <div class="subscribe__field">
+          <input
+            class="subscribe__input"
+            id="email-input"
+            type="email"
+            placeholder="your@email.com"
+            aria-label="Email адрес"
+            autocomplete="email"
+          />
+          <button class="btn subscribe__btn" type="submit">Подписаться</button>
+        </div>
+        <p class="subscribe__error" id="email-error" aria-live="polite"></p>
+      </form>
+
+      <div class="subscribe__list-wrap">
+        <div class="subscribe__list-header">
+          <h3 class="subscribe__list-title">Подписчики</h3>
+          <button class="btn btn--danger subscribe__clear" id="clear-btn" type="button" hidden>Очистить список</button>
+        </div>
+        <ul class="subscribe__list" id="subscribers-list"></ul>
+      </div>
+    </section>
+
+  </main>
+
+  <button class="btn theme-toggle" id="theme-toggle" aria-label="Сменить тему">
+    <span class="theme-toggle__icon" id="theme-icon">🌙</span>
+    <span id="theme-label">Тёмная тема</span>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>
